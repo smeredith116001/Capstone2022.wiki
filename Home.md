@@ -27,3 +27,11 @@ Tips and tricks on working in Windows with helpful shortcuts
 The ins and outs of Windows 10 giving a lot of information about different programs and tools within the OS
 
 -5: https://learning-oreilly-com.cobalt.champlain.edu/library/view/windows-10-inside/9780136836070/
+
+Links from Honeywell: 
+
+1- https://buildings.honeywell.com/us/en/solutions/optimization/ebi-600
+
+2- https://buildings.honeywell.com/content/dam/hbtbt/en/documents/downloads/Integrated_Ops_Interactive_0719_PP_d7_LR1.pdf
+
+3- https://www.automation.com/en-us/products/product15/honeywell-offers-a-virtual-experion
