@@ -10,3 +10,5 @@ Reaching out about the work:
 ![image](https://user-images.githubusercontent.com/63372239/196012385-2292a218-5f8a-43ea-a649-b4b473891ade.png)
 
 
+Learning new information about the program
+![image](https://user-images.githubusercontent.com/63372239/196012419-021b1bad-2f85-4c10-a29e-fb222ec155e2.png)
